@@ -8,3 +8,5 @@ Finaliza sintetizando a Resposta do ChatGPT Como Voz (gTTS) 🔊
 
 Não consegui validar completamente devido a limitações de quota:
 RateLimitError: You exceeded your current quota, please check your plan and billing details. 
+
+Link do google.colab do script: https://colab.research.google.com/drive/1ZjIO_mAqXfvxFHoNhrOPsDjcA1qqAgyw?usp=sharing
